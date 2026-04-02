@@ -48,7 +48,7 @@ var (
 	).WithEmptyResponse().Build()
 
 	ErrInstanceNotFound = NewFailureResponseBuilder(
-		errors.New(instanceDoesntExistMsg), http.StatusNotFound, instanceNotFoundErrorKey,
+		errors.New(instanceNotFoundMsg), http.StatusNotFound, instanceNotFoundErrorKey,
 	).WithEmptyResponse().Build()
 
 	ErrInstanceLimitMet = NewFailureResponse(
